@@ -1,0 +1,22 @@
+
+body{
+    font-family:sans-serif;
+    background-color: #e3f2fd;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+
+
+h1{
+    text-align: center;
+    margin-top: 1rem;
+    
+}
+
+h2{
+    text-align: center;
+    margin-top: 1rem;
+
+}
